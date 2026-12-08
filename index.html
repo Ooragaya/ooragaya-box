@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OORAGAYA BOX — Pickles, the way home tastes</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="description" content="OORAGAYA BOX: traditional old-style pickles (ooragaya) from Kappaladoddi, Krishna District, Andhra Pradesh. Mango, tomato, gongura, amla, ginger and yam pickle. No artificial colours, no preservatives. Order on WhatsApp.">
+<meta property="og:title" content="OORAGAYA BOX — Pickles, the way home tastes"><meta property="og:description" content="Four generations of family pickle-making from Kappaladoddi, Andhra Pradesh. No artificial colours, no preservatives."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"OORAGAYA BOX","description":"Traditional old-style pickles from Kappaladoddi, Krishna District, Andhra Pradesh. No artificial colours, no preservatives.","telephone":"+919398556948","founder":{"@type":"Person","name":"Sudha Yakkala"},"address":{"@type":"PostalAddress","addressLocality":"Kappaladoddi","addressRegion":"Andhra Pradesh","addressCountry":"IN"}}</script>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<noscript><div style="padding:30px;font-family:Georgia,serif"><h1>OORAGAYA BOX</h1><p>Family pickles from Kappaladoddi, Krishna District, Andhra Pradesh. Mango, tomato, gongura, amla, ginger and yam pickle. No artificial colours, no preservatives.</p><p>Order on WhatsApp: <a href="https://wa.me/919398556948">+91 93985 56948</a></p></div></noscript>
+<div class="track" id="track"><div class="stage">
+<div id="bgp"><img class="bgi on" src="images/bg/1.jpg" alt=""><img class="bgi" src="images/bg/2.jpg" alt=""><img class="bgi" src="images/bg/3.jpg" alt=""><img class="bgi" src="images/bg/4.jpg" alt=""><div id="bgs"></div><div id="bgv"></div></div>
+<canvas id="c"></canvas>
+<div class="nav lt" id="navb"><div class="brand"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#b5532f"/><circle cx="60" cy="60" r="50" fill="none" stroke="#f5eddf" stroke-width="1.5"/><text x="60" y="54" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="40" fill="#f5eddf">OB</text><path d="M36 70h48c0 15-10 26-24 26S36 85 36 70z" fill="#f5eddf"/><path d="M40 70c2-9 9-13 20-13s18 4 20 13z" fill="#8e2f1c"/><circle cx="52" cy="65" r="2" fill="#d98a5b"/><circle cx="64" cy="62" r="2" fill="#d98a5b"/><circle cx="72" cy="66" r="1.6" fill="#d98a5b"/><path d="M80 68c4-5 8-6 13-5-2 5-7 7-13 5z" fill="#a9c294"/></svg><span class="bt">OORAGAYA BOX</span></div>
+<div class="navr"><button class="cartbtn nv" id="storyBtn">Our story</button><button class="cartbtn" id="findBtn" style="opacity:0;pointer-events:none">✦ Quick order</button><button class="cartbtn" id="cartBtn">My box (<span id="cc">0</span>)</button></div></div>
+
+<div class="ov" id="hero"><small>Family pickles · Kappaladoddi, Andhra Pradesh</small><h1>OORAGAYA<span>BOX</span></h1><p>ఊరగాయ · Pickles, the way home tastes.</p><div class="hint">Scroll to open the box ↓</div></div>
+<div class="ov cap" id="c1"><h2>Lift the lid.</h2><p>Six pickles are waiting inside, each one made the slow way.</p></div>
+<div class="ov cap" id="c2"><h2>Six jars. One box.</h2><p>Turn the ring, pick your favourites and send your box to us on WhatsApp.</p></div>
+
+<div id="panel"><div class="ph"><img id="pi" alt=""><div><div id="pk"></div><h2 id="pn"></h2></div></div>
+<p id="pb"></p><div class="chips" id="pc"></div><div class="meta">Heat <span id="heat"></span><br>Pairs with <b id="pp"></b></div>
+<div class="sizes" id="sz"></div><div class="row"><div class="qty"><button id="mi" aria-label="Less">−</button><span id="q">1</span><button id="pl" aria-label="More">+</button></div><span class="total" id="tt"></span></div>
+<button class="cta" id="add">Add to my box</button><p class="trust">✓ Old-style recipe · No artificial colours · No preservatives</p></div>
+<div id="nav2"><button id="pv" aria-label="Previous">‹</button><div id="dots"></div><button id="nx" aria-label="Next">›</button></div>
+</div></div>
+<a class="wab" href="https://wa.me/919398556948?text=Hi%20OORAGAYA%20BOX!%20I%27d%20like%20to%20order%20pickles." target="_blank" rel="noopener" aria-label="Chat to order on WhatsApp">💬<span class="wl"> Chat to order</span></a>
+<div id="finder"><div id="fc"></div></div><div id="toast"></div>
+<aside id="drawer"><button class="x" id="x">✕</button><h3>My box</h3><div id="items"></div><div class="row"><b>Total</b><span class="total" id="gt">₹0</span></div>
+<input id="nm" placeholder="Your name"><textarea id="ad" placeholder="Delivery address and pincode"></textarea>
+<label class="gift"><input type="checkbox" id="gf"> This box is a gift</label><input id="gm" placeholder="Gift message (optional)" hidden>
+<div class="paytabs" id="pt"><button data-m="upi" class="on">Pay by UPI</button><button data-m="cod">Cash on delivery</button></div>
+<div id="upibox"><div id="qrw"><div id="qr"></div></div><a class="cta upi" id="upiLink" href="#">Pay with UPI app</a><p class="note" id="upinote"></p></div>
+<a class="cta wa" id="wa" href="#" target="_blank" rel="noopener">Send order on WhatsApp</a><p class="err" id="err"></p><p class="note">Delivery charges are confirmed on WhatsApp.</p></aside>
+<main class="page">
+<section class="band"><div class="sec" id="about"><div class="story" id="storyGrid">
+<figure class="sphoto"><img src="images/about/sudha.jpg" alt="Sudha Yakkala of OORAGAYA BOX" onerror="this.closest('.story').classList.add('solo');this.closest('figure').remove()"></figure>
+<div><small>Our story</small><h2>Four generations of pickle-making, from our family kitchen to yours.</h2>
+<p>Hello, I’m <b>Sudha Yakkala</b> from <b>Kappaladoddi</b>, a village in Krishna District, Andhra Pradesh. Pickle-making runs in my family. My great-grandmother began making pickles at home and selling them. My grandmother carried it on, then my mother, and the taste has passed from one kitchen to the next ever since.</p>
+<p>We still make our pickles the old style: <b>no artificial colours and no preservatives</b>. Our word for pickle is <i>ooragaya</i> (ఊరగాయ), and OORAGAYA BOX is how I now bring our family’s recipes to your table.</p>
+<p class="sign">— Sudha Yakkala</p></div></div>
+<div class="gens">
+<div class="gen"><i>1</i><b>Great-grandmother</b><p>Started making pickles at home and selling them.</p></div>
+<div class="gen"><i>2</i><b>Grandmother</b><p>Carried the recipes and the taste forward.</p></div>
+<div class="gen"><i>3</i><b>Mother</b><p>Kept the old-style way alive, jar after jar.</p></div>
+<div class="gen"><i>4</i><b>Sudha</b><p>Bringing our family’s pickles to your home as OORAGAYA BOX.</p></div></div></div></section>
+
+<section class="band alt"><div class="sec"><small>Our promise</small><h2>Honest pickles, made the old way.</h2>
+<div class="badges">
+<div class="badge"><span>✓</span><b>Old-style recipes</b><p>Made the way our family has always made them.</p></div>
+<div class="badge"><span>✓</span><b>No artificial colours</b><p>The colour comes from the ingredients, nothing added.</p></div>
+<div class="badge"><span>✓</span><b>No preservatives</b><p>Just ingredients, salt, spice and oil, the traditional way.</p></div>
+<div class="badge"><span>✓</span><b>Made by our family</b><p>From Kappaladoddi, Krishna District, Andhra Pradesh.</p></div></div></div></section>
+
+<section class="band" id="revsec" hidden><div class="sec"><small>Kind words</small><h2>What our customers say.</h2><div class="revs" id="reviews"></div></div></section>
+
+<section class="band alt"><div class="sec"><small>Good to know</small><h2>Questions, answered.</h2><div class="faq">
+<details><summary>How do I order?</summary><p>Pick your jars, add them to your box and tap “Send order on WhatsApp”. We confirm your order, delivery charges and payment details with you on WhatsApp.</p></details>
+<details><summary>How can I pay?</summary><p>By UPI or cash on delivery. If you choose UPI, we share our payment details with you.</p></details>
+<details><summary>Where do you deliver and what are the delivery charges?</summary><p>Send us your pincode on WhatsApp and we will confirm if we can deliver to you, along with the charges and time.</p></details>
+<details><summary>Do your pickles have preservatives or artificial colours?</summary><p>No. We make our pickles the old style, with no artificial colours and no preservatives.</p></details>
+<details><summary>Who makes the pickles?</summary><p>Our family in Kappaladoddi, Krishna District, Andhra Pradesh. Four generations have made these recipes, and I, Sudha Yakkala, run OORAGAYA BOX today.</p></details>
+<details><summary>Can I send a box as a gift?</summary><p>Yes. Tick “This box is a gift” in your box and add a message, and we will note it on your order.</p></details>
+<details><summary>What does “ooragaya” mean?</summary><p>Ooragaya (ఊరగాయ) is the Telugu word for pickle.</p></details></div></div></section>
+
+<section class="band" id="contact"><div class="sec"><small>Find us</small><h2>Say hello on WhatsApp.</h2>
+<div class="contact"><div><p><b>OORAGAYA BOX</b><br>Sudha Yakkala<br>Kappaladoddi, Krishna District<br>Andhra Pradesh, India</p><p>Tried our pickle? We would love to hear from you.</p></div>
+<div><a class="cta wa" href="https://wa.me/919398556948?text=Hi%20OORAGAYA%20BOX!" target="_blank" rel="noopener">Chat on WhatsApp · +91 93985 56948</a>
+<a class="cta alt2" href="https://www.google.com/maps/search/?api=1&query=Kappaladoddi%2C+Andhra+Pradesh" target="_blank" rel="noopener">See Kappaladoddi on the map</a></div></div></div></section></main>
+<footer><b class="fb">OORAGAYA BOX</b><br>Family pickles from Kappaladoddi, Krishna District, Andhra Pradesh<br>Old-style recipes · No artificial colours · No preservatives<br>WhatsApp <a href="https://wa.me/919398556948">+91 93985 56948</a> · Pay by UPI or cash on delivery<br><span id="fssai"></span><br>© 2026 OORAGAYA BOX · Sudha Yakkala · <a href="#" id="toTop">Back to the box ↑</a></footer>
+<script src="libs/three.min.js"></script>
+<script src="libs/qrcode.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body></html>
